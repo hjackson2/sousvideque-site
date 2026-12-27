@@ -25,14 +25,19 @@ nav{margin-left:auto;display:flex;gap:18px;align-items:center}nav a{color:var(--
 .btn.p{background:linear-gradient(135deg,var(--gold),var(--ember));color:#1a0d05;box-shadow:0 8px 30px #ff6a1f55}.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 40px #ff6a1f88}
 .btn.g{border:1px solid #ffffff33;color:var(--ink)}.btn.sm{padding:8px 15px;font-size:13px}
 .hero{position:relative;padding-top:62px;background:transparent}
-.hero-photo{position:relative;width:100%;height:min(58vh,calc(100vh - 292px));background:#000;overflow:hidden}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.hero-photo{position:relative;width:100%;background:#000;overflow:hidden}
+.hero-photo img{width:100%;height:auto;display:block}
 #embers{position:absolute;inset:0;width:100%;height:100%;z-index:1;opacity:.45;pointer-events:none}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:center;padding:16px 24px 16px;background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px;margin-top:12px}
-.hero h1{font-size:clamp(32px,3.6vw,52px);margin:8px 0 0}
+.hero .wrap{position:relative;z-index:2}
+@media(min-width:861px){
+.hero{max-width:1160px;margin:0 auto;padding:78px 22px 20px;display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}
+.hero-photo{border-radius:20px}
+.hero .wrap{max-width:none;margin:0;padding:22px 22px 24px;background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px}
+.hero h1{font-size:clamp(32px,3.2vw,48px);margin:10px 0 14px}
 .hero .lead{font-size:16px;line-height:1.45;max-width:none;margin:0}
-.hero .ctas{margin-top:12px;gap:8px}
+.hero .ctas{margin-top:16px;gap:8px}
 .hero .btn{padding:10px 16px;font-size:14px}
+}
 .eyebrow{display:inline-block;font:700 12px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);padding:8px 14px;border:1px solid #ffb34755;border-radius:999px;background:#ffb34712}
 h1{font-size:clamp(40px,6.4vw,84px);line-height:.98;margin:18px 0 16px;letter-spacing:-.02em}
 h1 .hot{background:linear-gradient(90deg,var(--gold),var(--ember),#ff3d1f);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -40,7 +45,7 @@ h1 .hot{background:linear-gradient(90deg,var(--gold),var(--ember),#ff3d1f);-webk
 section{padding:32px 0;border-bottom:1px solid #ffffff14;scroll-margin-top:74px;background:transparent}section .wrap{background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px;padding:36px 28px}h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
 h3.linehead{font-size:22px;margin:36px 0 0;color:var(--ink)}
 .kick{font:700 12px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ember);margin-bottom:12px}
-.story{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.story img{border-radius:20px;aspect-ratio:3/4;object-fit:cover;object-position:center 40%;height:auto;width:100%;box-shadow:0 30px 80px #000a}
+.story{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.story img{border-radius:20px;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;height:auto;width:100%;box-shadow:0 30px 80px #000a}
 .story p{color:var(--mute);font-size:17px}.story strong{color:var(--ink)}
 .explainer{background:transparent}
 .explainer .lead{margin-bottom:0}
@@ -70,9 +75,7 @@ h3.linehead{font-size:22px;margin:36px 0 0;color:var(--ink)}
 .cta{text-align:center;background:transparent}.cta .lead{margin:0 auto}
 footer{padding:20px 0 32px;color:var(--mute);font-size:14px;background:transparent}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px;padding:22px}footer a{color:var(--mute)}
 @media(max-width:860px){nav a:not(.btn){display:none}.story,.card{grid-template-columns:1fr}.belt,.belt.seven{grid-template-columns:repeat(2,1fr);row-gap:30px}.belt:before{display:none}.grid{grid-template-columns:repeat(2,1fr)}.gear,.stats{grid-template-columns:1fr}section{padding:20px 0}section .wrap,footer .wrap{padding:24px 18px;margin-left:12px;margin-right:12px}.player{margin-top:24px;border-radius:16px}
-.hero-photo{height:auto}
-.hero-photo img{height:auto;object-fit:unset}
-.hero .wrap{display:block;margin:12px;padding:24px 18px 28px}
+.hero .wrap{display:block;margin:12px;padding:24px 18px 28px;background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px}
 .hero h1{font-size:clamp(40px,6.4vw,84px);margin:18px 0 16px}
 .hero .lead{font-size:19px}
 .hero .ctas{margin-top:26px}}
@@ -113,7 +116,7 @@ footer{padding:20px 0 32px;color:var(--mute);font-size:14px;background:transpare
 <div class="st"><div class="ic">&#129385;</div><b>Raw</b><span>Season the cut</span></div>
 <div class="st"><div class="ic">&#129717;</div><b>Smoke</b><span>Real wood smoke first</span></div>
 <div class="st"><div class="ic">&#9832;</div><b>Bath</b><span>Hold at your target temp</span></div>
-<div class="st"><div class="ic">&#129533;</div><b>Pat dry</b><span>Pat it dry. Wet steams.</span></div>
+<div class="st"><div class="ic">&#128167;</div><b>Pat dry</b><span>Pat it dry. Wet steams.</span></div>
 <div class="st"><div class="ic">&#128293;</div><b>Bark finish</b><span>Hot smoker or grill</span></div>
 <div class="st"><div class="ic">&#128298;</div><b>Slice</b><span>After the bark</span></div>
 <div class="st"><div class="ic">&#127869;</div><b>Plate</b><span>Eat</span></div>
