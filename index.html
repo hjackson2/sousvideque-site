@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SousVideQue - Smoke + precision sous vide</title>
 <meta name="description" content="SousVideQue: real wood smoke plus precision sous vide. Smoke-first barbecue and bath-first cooks, hosted by Chef Hank alongside the original Shorts. Made with AI tools.">
 <link rel="canonical" href="https://sousvideque.net/">
@@ -16,37 +16,38 @@
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"SousVideQue","url":"https://sousvideque.net/","description":"Real wood smoke plus precision sous vide. Smoke-first barbecue and bath-first cooks."},{"@context":"https://schema.org","@type":"Organization","name":"SousVideQue","url":"https://sousvideque.net/","logo":"https://sousvideque.net/images/chef-backyard.jpg","sameAs":["https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA","https://aibottemplates.com/"]},{"@context":"https://schema.org","@type":"VideoObject","name":"What is SousVideQue? Smoke First, Sous Vide Precision, Bark Finish","description":"Most people know barbecue, and fewer know sous vide — SousVideQue brings both together: real smoke first, exact-degree sous vide water-bath precision (born in 1970s French Michelin kitchens and brought to the backyard), and a hot smoker finish for dark, crisp bark without dry meat or 2 a.m. babysitting.","thumbnailUrl":"https://i.ytimg.com/vi/-8TJ0gTQJgc/sddefault.jpg","uploadDate":"2026-12-27","contentUrl":"https://youtu.be/-8TJ0gTQJgc","embedUrl":"https://www.youtube-nocookie.com/embed/-8TJ0gTQJgc"}]</script>
 <style>
 :root{--bg:#0d0a09;--bg2:#15100d;--card:#1d1613;--ink:#f6eee6;--mute:#b9aca0;--ember:#ff6a1f;--gold:#ffb347;--line:#3a2c24}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden;background-color:var(--bg);background-image:linear-gradient(#0d0a09f0,#0d0a09f4),url(images/chef-backyard-soft.jpg);background-size:cover;background-position:center 18%;background-attachment:fixed}
-a{color:var(--gold)}img{max-width:100%;display:block}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden;background-color:#1a120e;background-image:linear-gradient(#0d0a0966,#0d0a0973),url(images/chef-backyard.jpg);background-size:cover;background-position:center 18%;background-attachment:fixed}
+a{color:var(--gold)}img{max-width:100%;height:auto;display:block}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 header.top{position:fixed;inset:0 0 auto;z-index:20;background:#0d0a09cc;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff12}
 header.top .wrap{display:flex;align-items:center;height:62px;gap:18px}.logo{font-weight:900;font-size:21px;color:var(--ink);text-decoration:none}.logo span{color:var(--ember)}
 nav{margin-left:auto;display:flex;gap:18px;align-items:center}nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .btn.p{background:linear-gradient(135deg,var(--gold),var(--ember));color:#1a0d05;box-shadow:0 8px 30px #ff6a1f55}.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 40px #ff6a1f88}
 .btn.g{border:1px solid #ffffff33;color:var(--ink)}.btn.sm{padding:8px 15px;font-size:13px}
-.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;overflow:hidden;background:#000}
-.hero-photo{position:absolute;inset:0;background:#000 url(images/chef-backyard.jpg) 28% 10%/cover no-repeat}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 0 38%,#0d0a09aa 58%,#0d0a09f2 78%),linear-gradient(transparent 62%,var(--bg));z-index:1}
-#embers{position:absolute;inset:0;width:100%;height:100%;z-index:1}.hero .wrap{position:relative;z-index:2;grid-column:2;padding-top:80px;padding-bottom:48px}
+.hero{position:relative;padding-top:62px;background:transparent}
+.hero-photo{position:relative;width:100%;background:#000}
+.hero-photo img{width:100%;height:auto;display:block}
+#embers{position:absolute;inset:0;width:100%;height:100%;z-index:1;opacity:.45;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-top:28px;padding-bottom:40px;background:#0d0a09c4;border:1px solid #ffffff14;border-radius:20px;margin-top:-28px}
 .eyebrow{display:inline-block;font:700 12px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);padding:8px 14px;border:1px solid #ffb34755;border-radius:999px;background:#ffb34712}
 h1{font-size:clamp(40px,6.4vw,84px);line-height:.98;margin:18px 0 16px;letter-spacing:-.02em}
 h1 .hot{background:linear-gradient(90deg,var(--gold),var(--ember),#ff3d1f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:19px;color:var(--mute);max-width:600px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-section{padding:90px 0;border-bottom:1px solid var(--line);scroll-margin-top:74px;background:#0d0a09e8}h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+section{padding:90px 0;border-bottom:1px solid #ffffff14;scroll-margin-top:74px;background:transparent}section .wrap{background:#0d0a09c4;border:1px solid #ffffff14;border-radius:20px;padding:36px 28px}h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
 h3.linehead{font-size:22px;margin:36px 0 0;color:var(--ink)}
 .kick{font:700 12px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ember);margin-bottom:12px}
-.story{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.story img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 80px #000a}
+.story{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.story img{border-radius:20px;aspect-ratio:9/16;object-fit:cover;object-position:center top;height:auto;box-shadow:0 30px 80px #000a}
 .story p{color:var(--mute);font-size:17px}.story strong{color:var(--ink)}
-.explainer{background:linear-gradient(180deg,#0d0a09f0,#15100df0)}
+.explainer{background:transparent}
 .explainer .lead{margin-bottom:0}
 .player{position:relative;width:100%;margin-top:32px;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 30px 80px #000a}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .watch{margin:16px 0 0}.watch a{display:inline-flex;align-items:center;min-height:44px}
-.line{background:linear-gradient(180deg,#0d0a09f0,#15100df0)}.belt{position:relative;margin-top:28px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.line{background:transparent}.belt{position:relative;margin-top:28px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.belt.seven{grid-template-columns:repeat(7,1fr)}
 .belt:before{content:"";position:absolute;left:4%;right:4%;top:52px;height:4px;border-radius:4px;background:repeating-linear-gradient(90deg,var(--line) 0 18px,#5a4033 18px 36px);animation:belt 1.2s linear infinite}
 @keyframes belt{to{background-position:36px 0}}
 .st{position:relative;text-align:center}.st .ic{width:104px;height:104px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:44px;background:var(--card);border:2px solid var(--line);position:relative;z-index:1;animation:glow 6s infinite}
-.st:nth-child(2) .ic{animation-delay:1s}.st:nth-child(3) .ic{animation-delay:2s}.st:nth-child(4) .ic{animation-delay:3s}.st:nth-child(5) .ic{animation-delay:4s}.st:nth-child(6) .ic{animation-delay:5s}
+.st:nth-child(2) .ic{animation-delay:1s}.st:nth-child(3) .ic{animation-delay:2s}.st:nth-child(4) .ic{animation-delay:3s}.st:nth-child(5) .ic{animation-delay:4s}.st:nth-child(6) .ic{animation-delay:5s}.st:nth-child(7) .ic{animation-delay:6s}
 @keyframes glow{0%,12%{border-color:var(--ember);box-shadow:0 0 40px #ff6a1f88;transform:scale(1.08)}20%,100%{border-color:var(--line);box-shadow:none;transform:none}}
 .st b{display:block;font-size:17px}.st span{color:var(--mute);font-size:14px}
 .pair{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px;justify-content:center}.pair a{padding:9px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);background:var(--card);font-size:14px}.pair a i{color:var(--ember);font-style:normal}
@@ -54,37 +55,34 @@ h3.linehead{font-size:22px;margin:36px 0 0;color:var(--ink)}
 .stat .n{font-size:46px;font-weight:900;color:var(--gold);line-height:1}.stat small{display:block;color:var(--mute);margin-top:8px;font-size:13px}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(4,1fr);margin-top:30px}
 .short{position:relative;background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);border:1px solid var(--line);transition:transform .25s,border-color .25s}
-.short:hover{transform:translateY(-4px);border-color:var(--ember)}.short img{aspect-ratio:9/16;object-fit:cover;width:100%}
+.short:hover{transform:translateY(-4px);border-color:var(--ember)}.short img{aspect-ratio:9/16;object-fit:cover;width:100%;height:auto}
 .short .play{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:#000a;display:grid;place-items:center;font-size:13px}
 .short div{padding:11px 13px;font-weight:700;font-size:15px}.short em{color:var(--ember);font-style:normal;font-size:12px;margin-right:4px}
 .gear{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.g{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
 .g b{display:block;font-size:18px;margin-bottom:6px}.g span{color:var(--mute);font-size:14px}.disc{color:var(--mute);font-size:14px;margin-top:18px}
-.card{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--card);border-radius:20px;padding:24px;align-items:center;border:1px solid var(--line)}.card img{border-radius:14px;aspect-ratio:4/5;object-fit:cover}
+.card{display:grid;grid-template-columns:280px 1fr;gap:28px;background:var(--card);border-radius:20px;padding:24px;align-items:center;border:1px solid var(--line)}.card img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;height:auto;width:100%}
 .note{background:#1d1714;border-left:4px solid var(--ember);padding:14px 18px;border-radius:8px;color:var(--mute)}
 #safety h2{font-size:28px}
-.cta{text-align:center;background:radial-gradient(ellipse at 50% 120%,#ff6a1f33,transparent 60%),#0d0a09e8}.cta .lead{margin:0 auto}
-footer{padding:36px 0 48px;color:var(--mute);font-size:14px;background:#0d0a09f2}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}footer a{color:var(--mute)}
-@media(max-width:860px){nav a:not(.btn){display:none}.story,.card{grid-template-columns:1fr}.belt{grid-template-columns:repeat(3,1fr);row-gap:30px}.belt:before{display:none}.grid{grid-template-columns:repeat(2,1fr)}.gear,.stats{grid-template-columns:1fr}section{padding:64px 0}.player{margin-top:24px;border-radius:16px}
-.hero{display:flex;flex-direction:column;min-height:auto;align-items:stretch}
-.hero-photo{position:relative;margin-top:62px;height:58vh;min-height:360px;background-position:32% 0%}
-.hero:before{display:none}
-.hero .wrap{grid-column:auto;padding-top:28px;padding-bottom:40px;background:var(--bg);max-width:none;width:100%}
+.cta{text-align:center;background:transparent}.cta .lead{margin:0 auto}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px;background:transparent}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;background:#0d0a09c4;border:1px solid #ffffff14;border-radius:20px;padding:22px}footer a{color:var(--mute)}
+@media(max-width:860px){nav a:not(.btn){display:none}.story,.card{grid-template-columns:1fr}.belt,.belt.seven{grid-template-columns:repeat(2,1fr);row-gap:30px}.belt:before{display:none}.grid{grid-template-columns:repeat(2,1fr)}.gear,.stats{grid-template-columns:1fr}section{padding:64px 0}section .wrap{padding:24px 18px}.player{margin-top:24px;border-radius:16px}
+.hero .wrap{margin-top:0;border-radius:0;border-left:0;border-right:0}
 body{background-attachment:scroll}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}#embers{display:none}}
 </style></head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/">SousVide<span>Que</span></a>
 <nav><a href="#explainer">Explainer</a><a href="#line">The method</a><a href="#shorts">Shorts</a><a href="#gear">Gear</a><a href="#turkey">Turkey card</a><a href="#safety">Safety</a><a class="btn p sm" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">Subscribe</a></nav></div></header>
 
-<div class="hero"><div class="hero-photo"><canvas id="embers" aria-hidden="true"></canvas></div><div class="wrap">
-<span class="eyebrow">Smoke + precision sous vide &middot; YouTube Shorts</span>
+<div class="hero"><div class="hero-photo"><img src="images/chef-backyard.jpg" alt="Chef Hank in his chef hat in the backyard beside a smoker" width="1280" height="720"><canvas id="embers" aria-hidden="true"></canvas></div><div class="wrap">
+<span class="eyebrow">Sous vide + BBQ Shorts</span>
 <h1>Smoke +<br><span class="hot">precision sous vide.</span></h1>
-<p class="lead">Real wood smoke, exact-degree sous vide, and a hot bark finish. Some cooks smoke first. Many still go bath first. One idea per Short. (Bark = the dark, flavorful crust on meat. No dogs involved.)</p>
+<p class="lead">Real wood smoke, exact-degree sous vide, and a hot bark finish. Smoke first or bath first, depending on the cut. One idea per Short. (Bark = the dark, flavorful crust on meat. No dogs involved.)</p>
 <div class="ctas"><a class="btn p" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">&#9654; Subscribe on YouTube</a><a class="btn g" href="#explainer">Watch the explainer</a><a class="btn g" href="#shorts">Watch the Shorts</a></div>
 </div></div>
 
 <section id="explainer" class="explainer"><div class="wrap">
 <div class="kick">Featured explainer</div><h2>What is SousVideQue?</h2>
-<p class="lead">Smoke first, sous vide precision, bark finish. Real smoke first, exact-degree sous vide water-bath precision, and a hot smoker finish for dark, crisp bark.</p>
+<p class="lead">Real smoke first, exact-degree sous vide water-bath precision, and a hot smoker finish for dark, crisp bark.</p>
 <div class="player">
 <iframe src="https://www.youtube-nocookie.com/embed/-8TJ0gTQJgc" title="What is SousVideQue? Smoke First, Sous Vide Precision, Bark Finish" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
 </div>
@@ -94,19 +92,20 @@ body{background-attachment:scroll}}
 <section id="about"><div class="wrap story">
 <div><div class="kick">The story</div><h2>Smoke, bath, and bark.</h2>
 <p>Most people know barbecue, and fewer know sous vide. <strong>SousVideQue brings both together:</strong> real wood smoke, exact-degree water-bath precision, and a hot finish for bark without dry meat or overnight babysitting.</p>
-<p>Every Short is one rule in the same shape: <strong>X first, Y second.</strong> Smoke first, bath second. Bath first, salt second. Bath first, grill second. Learn the order, and the cook gets a lot calmer.</p>
+<p>Most Shorts follow one simple rule: <strong>X first, Y second.</strong> Smoke first, bath second. Bath first, salt second. Bath first, grill second. Learn the order, and the cook gets a lot calmer.</p>
 <p>Short sous vide and BBQ videos, hosted by Chef Hank alongside our original Shorts. Made with AI tools.</p></div>
-<img src="images/skillet-sear.jpg" alt="Steak searing in a cast iron skillet" loading="lazy" width="600" height="1067">
+<img src="images/story-bbq.jpg" alt="Chef Hank smoking a brisket in the backyard" loading="lazy" width="720" height="1280">
 </div></section>
 
 <section id="line" class="line"><div class="wrap">
 <div class="kick">The cook line</div><h2>X first, Y second, all the way down the line.</h2>
-<p class="lead">Some cooks smoke first, then sous vide, then finish for bark. Many recipes still go bath first, then fire. Each Short zooms in on one handoff.</p>
+<p class="lead">Each line is one order of operations. Each Short zooms in on one handoff.</p>
 <h3 class="linehead">Smoke first</h3>
-<div class="belt">
+<div class="belt seven">
 <div class="st"><div class="ic">&#129385;</div><b>Raw</b><span>Season the cut</span></div>
-<div class="st"><div class="ic">&#127807;</div><b>Smoke</b><span>Real wood smoke first</span></div>
+<div class="st"><div class="ic">&#129717;</div><b>Smoke</b><span>Real wood smoke first</span></div>
 <div class="st"><div class="ic">&#9832;</div><b>Bath</b><span>Hold at your target temp</span></div>
+<div class="st"><div class="ic">&#129533;</div><b>Pat dry</b><span>Pat it dry. Wet steams.</span></div>
 <div class="st"><div class="ic">&#128293;</div><b>Bark finish</b><span>Hot smoker or grill</span></div>
 <div class="st"><div class="ic">&#128298;</div><b>Slice</b><span>After the bark</span></div>
 <div class="st"><div class="ic">&#127869;</div><b>Plate</b><span>Eat</span></div>
@@ -125,9 +124,9 @@ body{background-attachment:scroll}}
 
 <section id="shorts"><div class="wrap">
 <div class="kick">Shorts showcase</div><h2>Fresh off the grill.</h2>
-<p class="lead">Tap any card to watch on YouTube. Original Shorts stay up; Chef Hank companion Shorts sit beside them.</p>
+<p class="lead">Tap any card to watch on YouTube. New Shorts hosted by Chef Hank sit alongside our original Shorts.</p>
 <div class="stats">
-<div class="stat"><div class="n" data-count="13">0</div><small>Shorts linked on this page (each checked live via YouTube oEmbed, Dec 27, 2026)</small></div>
+<div class="stat"><div class="n" data-count="13">0</div><small>Shorts to watch</small></div>
 <div class="stat"><div class="n" data-count="2">0</div><small>Cook lines: smoke first, or bath first</small></div>
 <div class="stat"><div class="n" data-count="1">0</div><small>Rule per Short: X first, Y second</small></div>
 </div>
@@ -198,9 +197,9 @@ body{background-attachment:scroll}}
 (()=>{const c=document.getElementById('embers'),x=c.getContext('2d');let W,H,P=[];
 function r(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio}r();addEventListener('resize',r);
 function n(){return{x:Math.random()*W,y:H+Math.random()*H*.3,v:(.4+Math.random()*1.4)*devicePixelRatio,s:(1+Math.random()*2.6)*devicePixelRatio,w:Math.random()*6.28,l:1}}
-for(let i=0;i<110;i++){const p=n();p.y=Math.random()*H;P.push(p)}
+for(let i=0;i<48;i++){const p=n();p.y=Math.random()*H;P.push(p)}
 (function f(){x.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.w+=.03;p.x+=Math.sin(p.w)*.6;p.l=p.y/H;if(p.y<0)Object.assign(p,n());
-x.beginPath();x.arc(p.x,p.y,p.s,0,7);x.fillStyle=`rgba(255,${110+p.l*80|0},40,${.25+p.l*.7})`;x.shadowBlur=12;x.shadowColor='#ff6a1f';x.fill()}requestAnimationFrame(f)})();
+x.beginPath();x.arc(p.x,p.y,p.s,0,7);x.fillStyle=`rgba(255,${110+p.l*80|0},40,${.12+p.l*.38})`;x.shadowBlur=8;x.shadowColor='#ff6a1f';x.fill()}requestAnimationFrame(f)})();
 const io=new IntersectionObserver(e=>e.forEach(t=>{if(!t.isIntersecting)return;const el=t.target,to=+el.dataset.count;let i=0;const s=setInterval(()=>{el.textContent=++i;if(i>=to)clearInterval(s)},Math.max(30,600/to));io.unobserve(el)}));
 document.querySelectorAll('[data-count]').forEach(e=>io.observe(e));})();
 </script>
