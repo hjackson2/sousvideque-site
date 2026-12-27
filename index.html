@@ -28,10 +28,15 @@ nav{margin-left:auto;display:flex;gap:18px;align-items:center}nav a{color:var(--
 h1{font-size:clamp(44px,8vw,96px);line-height:.98;margin:18px 0 16px;letter-spacing:-.02em}
 h1 .hot{background:linear-gradient(90deg,var(--gold),var(--ember),#ff3d1f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:19px;color:var(--mute);max-width:600px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-section{padding:90px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+section{padding:90px 0;border-bottom:1px solid var(--line);scroll-margin-top:74px}h2{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
 .kick{font:700 12px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ember);margin-bottom:12px}
 .story{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.story img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 80px #000a}
 .story p{color:var(--mute);font-size:17px}.story strong{color:var(--ink)}
+.explainer{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.explainer .lead{margin-bottom:0}
+.player{position:relative;width:100%;margin-top:32px;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 30px 80px #000a}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.watch{margin:16px 0 0}.watch a{display:inline-flex;align-items:center;min-height:44px}
 .line{background:linear-gradient(180deg,var(--bg),var(--bg2))}.belt{position:relative;margin-top:40px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
 .belt:before{content:"";position:absolute;left:4%;right:4%;top:52px;height:4px;border-radius:4px;background:repeating-linear-gradient(90deg,var(--line) 0 18px,#5a4033 18px 36px);animation:belt 1.2s linear infinite}
 @keyframes belt{to{background-position:36px 0}}
@@ -54,18 +59,27 @@ section{padding:90px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(30
 #safety h2{font-size:28px}
 .cta{text-align:center;background:radial-gradient(ellipse at 50% 120%,#ff6a1f33,transparent 60%)}.cta .lead{margin:0 auto}
 footer{padding:36px 0 48px;color:var(--mute);font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}footer a{color:var(--mute)}
-@media(max-width:860px){nav a:not(.btn){display:none}.story,.card{grid-template-columns:1fr}.belt{grid-template-columns:repeat(3,1fr);row-gap:30px}.belt:before{display:none}.grid{grid-template-columns:repeat(2,1fr)}.gear,.stats{grid-template-columns:1fr}section{padding:64px 0}}
+@media(max-width:860px){nav a:not(.btn){display:none}.story,.card{grid-template-columns:1fr}.belt{grid-template-columns:repeat(3,1fr);row-gap:30px}.belt:before{display:none}.grid{grid-template-columns:repeat(2,1fr)}.gear,.stats{grid-template-columns:1fr}section{padding:64px 0}.player{margin-top:24px;border-radius:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}#embers{display:none}}
 </style></head><body>
 <header class="top"><div class="wrap"><a class="logo" href="#">SousVide<span>Que</span></a>
-<nav><a href="#line">The method</a><a href="#shorts">Shorts</a><a href="#gear">Gear</a><a href="#turkey">Turkey card</a><a href="#safety">Safety</a><a class="btn p sm" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">Subscribe</a></nav></div></header>
+<nav><a href="#explainer">Explainer</a><a href="#line">The method</a><a href="#shorts">Shorts</a><a href="#gear">Gear</a><a href="#turkey">Turkey card</a><a href="#safety">Safety</a><a class="btn p sm" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">Subscribe</a></nav></div></header>
 
 <div class="hero"><canvas id="embers" aria-hidden="true"></canvas><div class="wrap">
 <span class="eyebrow">Sous vide &times; BBQ &middot; YouTube Shorts</span>
 <h1>Bath first.<br><span class="hot">Bark second.</span></h1>
 <p class="lead">Water bath for edge-to-edge tenderness. Fire for the crust. One idea per Short, no fluff. (Bark = the dark, flavorful crust on meat. No dogs involved.)</p>
-<div class="ctas"><a class="btn p" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">&#9654; Subscribe on YouTube</a><a class="btn g" href="#shorts">Watch the Shorts</a></div>
+<div class="ctas"><a class="btn p" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">&#9654; Subscribe on YouTube</a><a class="btn g" href="#explainer">Watch the explainer</a><a class="btn g" href="#shorts">Watch the Shorts</a></div>
 </div></div>
+
+<section id="explainer" class="explainer"><div class="wrap">
+<div class="kick">Featured explainer</div><h2>What is SousVideQue?</h2>
+<p class="lead">Smoke first, sous vide precision, bark finish.</p>
+<div class="player">
+<iframe src="https://www.youtube-nocookie.com/embed/-8TJ0gTQJgc" title="What is SousVideQue? Smoke First, Sous Vide Precision, Bark Finish" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+</div>
+<p class="watch"><a href="https://youtu.be/-8TJ0gTQJgc" rel="noopener">Watch on YouTube &rarr;</a></p>
+</div></section>
 
 <section id="about"><div class="wrap story">
 <div><div class="kick">The story</div><h2>Two cooks, one steak.</h2>

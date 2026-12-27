@@ -6,7 +6,7 @@ Live site: [https://sousvideque.net](https://sousvideque.net)
 
 ## What's on the site
 
-- A homepage that explains the method, walks through the cook-line stations, and links Shorts from the [SousVideQue YouTube channel](https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA) (the site also uses the handle @SousVideQue).
+- A homepage that explains the method, walks through the cook-line stations, and links Shorts from the [SousVideQue YouTube channel](https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA) (the site also uses the handle @SousVideQue). The homepage also embeds the 16:9 explainer [What is SousVideQue? Smoke First, Sous Vide Precision, Bark Finish](https://youtu.be/-8TJ0gTQJgc).
 - Time-and-temp chart pages for ribeye, chicken breast, pork chop, turkey breast, salmon, and prime rib.
 - A [gear](https://sousvideque.net/gear/) page, plus Amazon Associate links for tools shown in the Shorts.
 - A free Thanksgiving turkey card and a pay-what-you-want holiday cheat sheet (linked from the homepage).
