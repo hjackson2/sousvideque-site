@@ -1,12 +1,12 @@
 # sousvideque-site
 
-Static site for **[SousVideQue](https://sousvideque.net)** — a faceless short-form YouTube channel about cooking sous vide first, then using fire (grill, sear, or smoke) for the crust ("bark"). The tagline is "Bath first, bark second." Some visuals and narration are AI-generated.
+Static site for **[SousVideQue](https://sousvideque.net)** — short sous vide and BBQ videos, hosted by Chef Hank alongside the original Shorts. The channel pairs real wood smoke with precision sous vide. Some cooks smoke first, then sous vide, then finish for bark. Many recipes still go bath first, then fire. Made with AI tools. Designed by SousVideQue.
 
 Live site: [https://sousvideque.net](https://sousvideque.net)
 
 ## What's on the site
 
-- A homepage that explains the method, walks through the cook-line stations, and links Shorts from the [SousVideQue YouTube channel](https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA) (the site also uses the handle @SousVideQue). The homepage also embeds the 16:9 explainer [What is SousVideQue? Smoke First, Sous Vide Precision, Bark Finish](https://youtu.be/-8TJ0gTQJgc).
+- A homepage that explains the method, walks through the smoke-first and bath-first cook lines, and links Shorts from the [SousVideQue YouTube channel](https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA) (the site also uses the handle @SousVideQue). The homepage also embeds the 16:9 explainer [What is SousVideQue? Smoke First, Sous Vide Precision, Bark Finish](https://youtu.be/-8TJ0gTQJgc).
 - Time-and-temp chart pages for ribeye, chicken breast, pork chop, turkey breast, salmon, and prime rib.
 - A [gear](https://sousvideque.net/gear/) page, plus Amazon Associate links for tools shown in the Shorts.
 - A free Thanksgiving turkey card and a pay-what-you-want holiday cheat sheet (linked from the homepage).
@@ -30,3 +30,4 @@ The live site responds with `server: GitHub.com`, which matches that hosting.
 
 - Live site: [sousvideque.net](https://sousvideque.net)
 - YouTube channel: [UCR07zdfLHMdb0ejEJ_gkJZA](https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA)
+- More from Hank: [aibottemplates.com](https://aibottemplates.com/)
