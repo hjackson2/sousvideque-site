@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sous vide brisket time &amp; temp chart - SousVideQue</title>
+<meta name="description" content="Sous vide brisket time and temperature chart with smoke-first and bath-first barbecue flows, smoker and oven bark finishes, and USDA safety notes.">
+<link rel="canonical" href="https://sousvideque.net/brisket-time-temp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SousVideQue">
+<meta property="og:title" content="Sous vide brisket time &amp; temp chart - SousVideQue">
+<meta property="og:description" content="Sous vide brisket time and temperature chart with smoke-first and bath-first barbecue flows, smoker and oven bark finishes, and USDA safety notes.">
+<meta property="og:url" content="https://sousvideque.net/brisket-time-temp/">
+<meta property="og:image" content="https://sousvideque.net/images/chef-backyard.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sous vide brisket time &amp; temp chart - SousVideQue">
+<meta name="twitter:description" content="Sous vide brisket time and temperature chart with smoke-first and bath-first barbecue flows, smoker and oven bark finishes, and USDA safety notes.">
+<meta name="twitter:image" content="https://sousvideque.net/images/chef-backyard.jpg">
+<style>
+:root{--bg:#0d0a09;--bg2:#15100d;--card:#1d1613;--ink:#f6eee6;--mute:#b9aca0;--ember:#ff6a1f;--gold:#ffb347;--line:#3a2c24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html{background:#1a120e}body{margin:0;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden;background:transparent;position:relative}body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(#0d0a094d,#0d0a0966),url(/images/chef-backyard.jpg) center 18%/cover no-repeat;filter:blur(3px);transform:scale(1.04)}body>*{position:relative;z-index:1}
+a{color:var(--gold)}img{max-width:100%;height:auto;display:block}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+header.top{position:fixed;inset:0 0 auto;z-index:20;background:#0d0a09cc;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff12}
+header.top .wrap{display:flex;align-items:center;height:62px;gap:18px}.logo{font-weight:900;font-size:21px;color:var(--ink);text-decoration:none}.logo span{color:var(--ember)}
+nav{margin-left:auto;display:flex;gap:18px;align-items:center}nav a{color:var(--mute);text-decoration:none;font-size:14px}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn.p{background:linear-gradient(135deg,var(--gold),var(--ember));color:#1a0d05;box-shadow:0 8px 30px #ff6a1f55}.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 40px #ff6a1f88}
+.btn.g{border:1px solid #ffffff33;color:var(--ink)}.btn.sm{padding:8px 15px;font-size:13px}
+.kick{font:700 12px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ember);margin-bottom:12px}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.05;margin:12px 0 16px;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.5vw,36px);line-height:1.15;margin:0 0 14px}
+h3{font-size:20px;margin:28px 0 10px}
+.lead{font-size:19px;color:var(--mute);max-width:720px}
+section{padding:32px 0;border-bottom:1px solid #ffffff14}section .wrap{background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px;padding:36px 28px}
+.note{background:#1d1714;border-left:4px solid var(--ember);padding:14px 18px;border-radius:8px;color:var(--mute);margin:18px 0}
+.disc{color:var(--mute);font-size:14px;margin-top:18px}
+.gear{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.g{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:inherit;display:block}
+.g b{display:block;font-size:18px;margin-bottom:6px;color:var(--ink)}.g span{color:var(--mute);font-size:14px}
+table.chart{width:100%;border-collapse:collapse;margin:18px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15px}
+table.chart th,table.chart td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.chart th{background:#251c18;color:var(--gold);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+table.chart tr:last-child td{border-bottom:none}
+table.chart td.temp{font-weight:700;color:var(--ink);white-space:nowrap}
+.sources{list-style:none;padding:0;margin:12px 0 0}.sources li{margin:0 0 10px;color:var(--mute);font-size:14px;padding-left:0}
+.sources a{word-break:break-word}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;background:#0d0a09d9;border:1px solid #ffffff14;border-radius:20px;padding:22px}footer a{color:var(--mute)}
+@media(max-width:860px){section .wrap{padding:24px 18px}nav a:not(.btn){display:none}.gear{grid-template-columns:1fr}section{padding:20px 0}section .wrap,footer .wrap{margin-left:12px;margin-right:12px}table.chart{font-size:14px}table.chart th,table.chart td{padding:10px}}
+</style><script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Sous vide brisket time & temp chart - SousVideQue","url":"https://sousvideque.net/brisket-time-temp/","description":"Sous vide brisket time and temperature chart with smoke-first and bath-first barbecue flows, smoker and oven bark finishes, and USDA safety notes.","isPartOf":{"@type":"WebSite","name":"SousVideQue","url":"https://sousvideque.net/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sousvideque.net/"},{"@type":"ListItem","position":2,"name":"Sous vide brisket time &amp; temp.","item":"https://sousvideque.net/brisket-time-temp/"}]}]</script>
+</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="/">SousVide<span>Que</span></a>
+<nav><a href="/">Home</a><a href="/#shorts">Shorts</a><a href="/gear/">Gear</a><a href="/#safety">Safety</a><a class="btn p sm" href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA?sub_confirmation=1" rel="noopener">Subscribe</a></nav></div></header>
+
+<section style="padding-top:90px"><div class="wrap">
+<div class="kick">Weekly cook chart</div>
+<h1>Sous vide brisket time &amp; temp.</h1>
+<p class="lead">A sourced chart for brisket finished with a barbecue bark. Bath temperatures and times come from Serious Eats and Anova Culinary, with Douglas Baldwin's brisket recipe shown separately. Hank's smoke-first method comes from the brisket Short. The USDA FSIS consumer minimum for beef roasts is shown separately. This is not professional food-safety advice—use a thermometer and follow the linked sources.</p>
+<h2>Brisket bath chart</h2>
+<p style="color:var(--mute)">Serious Eats and Anova give two recommended bath settings for barbecue brisket. These are texture choices, not a USDA consumer minimum.</p>
+<table class="chart">
+<tr><th>Texture</th><th>Bath temperature</th><th>Time</th></tr>
+<tr><td>Firm and meaty, like a tender steak</td><td class="temp">135°F / 57°C</td><td>36 to 72 hours</td></tr>
+<tr><td>Extra moist with traditional texture (Serious Eats: 155°F for between 24 and 36 hours is ideal)</td><td class="temp">155°F / 68°C</td><td>24 to 36 hours</td></tr>
+</table>
+<p style="color:var(--mute)">Serious Eats says that at 135°F the brisket softens while keeping its structure: still quite tough after 12 hours, as tender as a New York strip after 24, and spoon-tender by 72 hours. It calls 145°F a dead zone: too cool to break down like traditional brisket, but hot enough to dry out.</p>
+<p style="color:var(--mute)">Sources: <a href="https://www.seriouseats.com/sous-vide-barbecue-smoked-bbq-brisket-texas-recipe" rel="noopener">Serious Eats, Sous Vide Smoked Brisket</a> · <a href="https://recipes.anovaculinary.com/recipe/sous-vide-smoked-brisket" rel="noopener">Anova Culinary, Sous Vide Smoked Brisket</a></p>
+<h2>Hank's method: smoke first, bath second, bark third</h2>
+<p style="color:var(--mute)">From the Short <a href="https://www.youtube.com/shorts/BR9FXuI1KAs" rel="noopener">3-stage smoked brisket: smoke first, sous vide, bark finish</a>: smoke the seasoned brisket low for one hour to lock in wood flavor, move it into a 155°F sous vide bath for 24 hours, then put it back on a hot smoker to build a dark, crunchy bark. Hank's tip from the same Short: he uses mayonnaise as a binder when seasoning the brisket.</p>
+<p style="color:var(--mute)">Douglas Baldwin's brisket recipe also flavors the brisket before the bath, either by smoking it for 30–60 minutes or by searing the fat cap with a blowtorch. Source: <a href="https://douglasbaldwin.com/sous-vide.html" rel="noopener">Douglas Baldwin, A Practical Guide to Sous Vide Cooking</a></p>
+<h2>Other published brisket settings (Baldwin)</h2>
+<p style="color:var(--mute)">Baldwin prefers to cook brisket at 176°F (80°C) for 24–36 hours, notes that some like 135°F (57°C) for 36–48 hours, and says the French Laundry is said to cook brisket at 147°F (64°C) for 48 hours. These are different recipes from the chart above. Source: <a href="https://douglasbaldwin.com/sous-vide.html" rel="noopener">Baldwin</a></p>
+<h2>USDA FSIS consumer minimum (traditional cook)</h2>
+<p style="color:var(--mute)">USDA FSIS consumer guidance for beef steaks, chops, and roasts is a minimum internal temperature of 145°F (62.8°C), then rest at least 3 minutes, measured with a food thermometer. That is the agency's traditional-cook consumer chart, not a sous vide time-at-temp schedule. Source: <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart" rel="noopener">FSIS Safe Minimum Internal Temperature Chart</a></p>
+<h2>Full cook: brisket, step by step</h2>
+<h3>1. Shopping and size</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Serious Eats and Anova use a flat-cut or point-cut brisket of about 5 pounds. Serious Eats strongly recommends a brisket with the fat cap intact and good marbling; a fully trimmed flat can come out dry.</li>
+</ul>
+<h3>2. Prep and seasoning</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Serious Eats uses a Texas-style rub of kosher salt and coarsely ground black pepper, and rubs two-thirds of it over the brisket, saving one-third for the finish.</li>
+<li>Optional: pink curing salt for a pink "smoke" ring, which Serious Eats calls purely cosmetic.</li>
+</ul>
+<h3>3. Bag</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Serious Eats slices the brisket in half crosswise so it fits in the bags, and folds the bag top over while adding the meat so juices stay off the seal. If using pink salt, it rests the sealed brisket 2 to 3 hours in the refrigerator.</li>
+</ul>
+<h3>4. Smoke first (Hank's method) or skip to the bath</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li><b>Smoke first, bath second, bark third:</b> smoke the seasoned brisket low for one hour (Hank's method, Short above), then bag it for the bath.</li>
+<li><b>Bath first, smoke second:</b> Serious Eats cooks the brisket in the bath first and adds smoke during the finishing step. It notes that smoke flavor adheres to raw meat better than cooked meat, but finds the smoke from finishing after the bath ample.</li>
+<li>Anova's "Sous Vide and BBQ" rules: smoke as low as possible, around 150°F–180°F, and do not let the meat's internal temperature exceed the target bath temperature, before or after the bath. Source: <a href="https://anovaculinary.com/blogs/blog/sous-vide-bbq" rel="noopener">Anova Culinary, Sous Vide and BBQ</a></li>
+</ul>
+<h3>5. Bath</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Cook at the chart setting you want: 155°F for 24 to 36 hours, or 135°F for 36 to 72 hours. Hank's method uses 155°F for 24 hours.</li>
+<li>Cover the bath. Baldwin notes the bag can puff and float, and says to hold bags under water with a wire rack or other restraint.</li>
+</ul>
+<h3>6. Chill or hold</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Serious Eats lets the cooked brisket cool at least to room temperature before finishing; an ice bath can speed this up. It can be stored in the refrigerator at this stage for up to 1 week before finishing. That week is longer than the FSIS leftover window of 3 to 4 days in the fridge. Use the FSIS rules for storage time and leftover reheating.</li>
+<li><b>USDA FSIS: "Leftovers can be kept in the refrigerator for 3 to 4 days." Reheat leftovers to 165°F, as measured with a food thermometer.</b> Source: <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety" rel="noopener">FSIS Leftovers and Food Safety</a></li>
+</ul>
+<h3>7. Dry</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Serious Eats removes the brisket from the bags and carefully blots it dry with paper towels, then rubs the reserved salt and pepper into the surface.</li>
+</ul>
+<h3>8. Finish: bark</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li><b>Smoker or grill:</b> Serious Eats puts the brisket on the cooler side of the grill, fat cap up, adds hardwood chunks to the hotter side, and keeps the cooker between 275 and 300°F (135 and 149°C) until a deep, dark bark forms, about 3 hours.</li>
+<li><b>Oven:</b> Serious Eats roasts at 300°F (150°C), or 275°F / 135°C on convection, on a wire rack, fat cap up, until a deep, dark bark forms, about 2 hours.</li>
+<li>Hank's method puts the brisket back on a hot smoker for the bark (Short above).</li>
+</ul>
+<h3>9. Rest, slice, serve</h3>
+<ul style="color:var(--mute);max-width:760px">
+<li>Serious Eats tents the brisket with foil and rests it until the temperature drops to between 145 and 165°F (63 and 74°C), about 30 minutes, then slices against the grain into thin strips. Elsewhere on the same page it says to rest 15 minutes.</li>
+</ul>
+<h2>Troubleshooting: five common mistakes</h2>
+<ol style="color:var(--mute);max-width:720px">
+<li><b>Trimmed, lean flat.</b> Can come out dry; look for the fat cap and marbling (Serious Eats).</li>
+<li><b>Wet surface before the bark.</b> Blot dry before the finish (Serious Eats).</li>
+<li><b>Smoking past the bath target.</b> Keep the internal temperature below the bath target while smoking (Anova).</li>
+<li><b>Bag floating.</b> Hold it under water (Baldwin).</li>
+<li><b>Slicing with the grain.</b> Slice against the grain (Serious Eats).</li>
+</ol>
+<h2>Brisket Short on @SousVideQue</h2>
+<ul style="color:var(--mute);max-width:760px">
+<li><a href="https://www.youtube.com/shorts/BR9FXuI1KAs" rel="noopener">3-stage smoked brisket: smoke first, sous vide, bark finish</a></li>
+</ul>
+<p style="color:var(--mute)">This page is not food-safety advice. See the food-safety note on the home page.</p>
+<h2>Sources</h2>
+<ul class="sources">
+<li>1. Serious Eats, "Sous Vide Smoked Brisket" (J. Kenji López-Alt): <a href="https://www.seriouseats.com/sous-vide-barbecue-smoked-bbq-brisket-texas-recipe" rel="noopener">https://www.seriouseats.com/sous-vide-barbecue-smoked-bbq-brisket-texas-recipe</a></li>
+<li>2. Anova Culinary, "Sous Vide Smoked Brisket": <a href="https://recipes.anovaculinary.com/recipe/sous-vide-smoked-brisket" rel="noopener">https://recipes.anovaculinary.com/recipe/sous-vide-smoked-brisket</a></li>
+<li>3. Douglas Baldwin, "A Practical Guide to Sous Vide Cooking": <a href="https://douglasbaldwin.com/sous-vide.html" rel="noopener">https://douglasbaldwin.com/sous-vide.html</a></li>
+<li>4. Anova Culinary, "Sous Vide and BBQ": <a href="https://anovaculinary.com/blogs/blog/sous-vide-bbq" rel="noopener">https://anovaculinary.com/blogs/blog/sous-vide-bbq</a></li>
+<li>5. USDA FSIS, Safe Minimum Internal Temperature Chart: <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart" rel="noopener">https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart</a></li>
+<li>6. USDA FSIS, Leftovers and Food Safety: <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety" rel="noopener">https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety</a></li>
+</ul>
+
+<h2>Sous vide time &amp; temp guides</h2>
+<ul class="sources">
+<li><a href="/gear/">Thanksgiving gear guide</a></li>
+<li><a href="/ribeye-time-temp/">Ribeye sous vide time &amp; temp chart</a></li>
+<li><a href="/chicken-breast-time-temp/">Chicken breast sous vide time &amp; temp chart</a></li>
+<li><a href="/chicken-thighs-time-temp/">Chicken thighs sous vide time &amp; temp chart</a></li>
+<li><a href="/pork-chop-time-temp/">Pork chop sous vide time &amp; temp chart</a></li>
+<li><a href="/turkey-breast-time-temp/">Turkey breast sous vide time &amp; temp chart</a></li>
+<li><a href="/salmon-time-temp/">Salmon sous vide time &amp; temp chart</a></li>
+<li><a href="/prime-rib-time-temp/">Prime rib sous vide time &amp; temp chart</a></li>
+<li><a href="/brisket-time-temp/">Brisket sous vide time &amp; temp chart</a></li>
+<li><a href="/pork-shoulder-time-temp/">Pork shoulder sous vide time &amp; temp chart</a></li>
+</ul>
+</div></section>
+
+<footer><div class="wrap">
+<div><b style="color:var(--ink)">SousVide<span style="color:var(--ember)">Que</span></b><br>Not professional food-safety advice. Made with AI tools. Designed by SousVideQue.<br>&copy; 2026 SousVideQue</div>
+<div><a href="/">Home</a> &middot; <a href="/gear/">Gear</a> &middot; <a href="https://www.youtube.com/channel/UCR07zdfLHMdb0ejEJ_gkJZA" rel="noopener">YouTube</a> &middot; <a href="/#safety">Food-safety note</a> &middot; <a href="https://aibottemplates.com/" rel="noopener">More from Hank: aibottemplates.com</a></div>
+</div></footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2925ec942a8d446daf448a9c0da99a35"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
